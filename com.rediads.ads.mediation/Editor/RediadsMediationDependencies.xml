@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The no-code Rediads custom event (Android A33, iOS change 45). AdMob mediation groups and Ad Manager
+  yield groups create it by its class name:
+    Android: com.rediads.admob.RediadsMediationAdapter, in rediads-admob 0.1.3 or later
+    iOS:     RediadsMediationAdapter, in the RediadsAdMob pod 0.1.6 or later
+  The game calls nothing: the class reads the account and placement from the custom event's parameter
+  and starts the SDK itself. So this package has no C#; it only adds the native SDKs.
+  Google's SDK comes with Google's plugin (com.google.ads.mobile), at the game's own version: Android
+  play-services-ads 23.0.0 or later, iOS Google-Mobile-Ads-SDK 12 or 13.
+  The versions here equal the other packages' (scripts/build_release.sh checks).
+-->
+<dependencies>
+  <androidPackages>
+    <androidPackage spec="com.rediads:rediads-admob:0.1.4">
+      <repositories>
+        <repository>https://repo.maven.apache.org/maven2</repository>
+      </repositories>
+    </androidPackage>
+  </androidPackages>
+  <iosPods>
+    <iosPod name="RediadsAdMob" version="0.1.6">
+      <sources>
+        <source>https://github.com/rediads-hq/rediads-ios.git</source>
+        <source>https://cdn.cocoapods.org/</source>
+      </sources>
+    </iosPod>
+    <!-- Viewability measurement (Open Measurement), found by the SDK at run time. Its framework is
+         dynamic, and CocoaPods embeds dynamic frameworks only for app targets, so this pod goes to
+         Unity-iPhone as well as UnityFramework. -->
+    <iosPod name="RediadsOM" version="0.1.6" addToAllTargets="true" />
+  </iosPods>
+</dependencies>

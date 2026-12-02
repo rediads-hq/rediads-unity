@@ -1,0 +1,22 @@
+{
+  "name": "com.rediads.ads.mediation",
+  "version": "0.1.0",
+  "displayName": "Rediads Mediation Adapter",
+  "description": "The Rediads custom event for AdMob and Google Ad Manager mediation, with no game code: this package only adds the native Rediads SDKs, and you enter the class name in your mediation groups.",
+  "unity": "2022.3",
+  "author": {
+    "name": "Rediads",
+    "url": "https://rediads.com"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "com.unity.external-dependency-manager": "2.1.0"
+  },
+  "keywords": [
+    "ads",
+    "rediads",
+    "admob",
+    "ad manager",
+    "mediation"
+  ]
+}

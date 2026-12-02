@@ -1,6 +1,6 @@
 {
   "name": "com.rediads.ads",
-  "version": "0.1.0-beta1",
+  "version": "0.1.0",
   "displayName": "Rediads Ads",
   "description": "Banner, interstitial and rewarded ads from the Rediads SDK (iOS and Android), and Rediads bids for AdMob mediation.",
   "unity": "2022.3",

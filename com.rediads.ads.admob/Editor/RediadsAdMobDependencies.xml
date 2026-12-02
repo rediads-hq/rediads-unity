@@ -6,17 +6,17 @@
 -->
 <dependencies>
   <androidPackages>
-    <androidPackage spec="com.rediads:rediads-admob:0.1.0-beta1">
+    <androidPackage spec="com.rediads:rediads-admob:0.1.4">
       <repositories>
         <repository>https://repo.maven.apache.org/maven2</repository>
       </repositories>
     </androidPackage>
     <!-- The bridge (rediads-unity-admob.aar) uses the engine's mediation classes. -->
-    <androidPackage spec="com.rediads:rediads-engine:0.1.0-beta1" />
-    <androidPackage spec="com.rediads:rediads-admob-adapters:0.1.0-beta1" />
+    <androidPackage spec="com.rediads:rediads-engine:0.1.4" />
+    <androidPackage spec="com.rediads:rediads-admob-adapters:0.1.4" />
   </androidPackages>
   <iosPods>
-    <iosPod name="RediadsAdMobAdapters" version="0.1.3">
+    <iosPod name="RediadsAdMobAdapters" version="0.1.6">
       <sources>
         <source>https://github.com/rediads-hq/rediads-ios.git</source>
         <source>https://cdn.cocoapods.org/</source>

@@ -1,7 +1,7 @@
 # Rediads Ads for Unity
 
 Banners, interstitials and rewarded ads for Unity games on iOS and Android, drawn by the native Rediads
-SDKs (iOS 0.1.3, Android 0.1.0-beta1). Version 0.1.0-beta1.
+SDKs (iOS 0.1.6, Android 0.1.4). Version 0.1.0.
 
 Requires Unity 2022.3 or later, iOS 15 or later, Android 7.0 (API 24) or later, and Unity's External
 Dependency Manager (added with this package), which adds the native SDKs to your Xcode and Gradle builds.
